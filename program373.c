@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>
@@ -7,19 +8,20 @@ bool SearchElement(int Arr[], int iLength, int iNo)
     int iCnt = 0;
     bool bFlag = false;
 
-    for (iCnt = 0; iCnt < iLength; iCnt++)
+    // Backward traversal (Right to Left)
+    for (iCnt = iLength - 1; iCnt >= 0; iCnt--)
     {
         if (Arr[iCnt] == iNo)
         {
             bFlag = true;
-            break; // Optional: stop once found
+            break;
         }
     }
 
     return bFlag;
 }
 
-//Time complexity O(N)
+// Time Complexity: O(N)
 
 int main()
 {
@@ -56,6 +58,7 @@ int main()
     }
 
     printf("Enter the number that you want to search:\n");
+
     if (scanf("%d", &iValue) != 1)
     {
         printf("Invalid input\n");
@@ -64,6 +67,7 @@ int main()
     }
 
     bRet = SearchElement(ptr, iSize, iValue);
+
     if (bRet == true)
     {
         printf("Element is present\n");
