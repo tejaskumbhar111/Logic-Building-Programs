@@ -2,6 +2,9 @@
 #include <stdlib.h>
 #include <stdbool.h>
 
+
+//Linear search
+
 bool SearchElement(int Arr[], int iLength, int iNo)
 {
     int iCnt = 0;
